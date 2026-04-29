@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cf-workflow-ts-start-demo",
+  "compatibility_date": "2026-04-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "./src/server.ts",
+  "workflows": [
+    {
+        "name": "syosetsu-translator-workflow",
+        "binding": "ST_WORKFLOW",
+        "class_name": "SyosetsuTranslatorWorkflow"
+    }
+  ]
+}
